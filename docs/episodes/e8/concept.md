@@ -1,4 +1,4 @@
-# Episode 8: AI Broke Cryptography, How Bad It Really Is?
+# Episode 8: AI Broke Cryptography, How Bad Is It Really?
 
 **Status date:** January 2027. Facts come from
 [howbadisit](https://github.com/marekkirejczyk/howbadisit), last checked on 2026-12-28.

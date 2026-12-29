@@ -16,7 +16,7 @@ from zkmarek.video.slides.e8.tls import Tls
 
 EPISODE8 = [
     Intro(sound="data/sound/episode3/slide0-0.mp3", background_sound="data/sound/e7/background.mp3"),
-    TitleSlide("AI Broke Cryptography,", subtitle="How Bad It Really Is?", wait_time=1),
+    TitleSlide("AI Broke Cryptography,", subtitle="How Bad Is It Really?", wait_time=1),
     News(),
     TitleSlide("The basics", wait_time=1),
     Basics(),

@@ -1,4 +1,4 @@
-# Episode 8: AI Broke Cryptography, How Bad It Really Is?
+# Episode 8: AI Broke Cryptography, How Bad Is It Really?
 
 ## Goal
 
