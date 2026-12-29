@@ -3,4 +3,5 @@
 rm -fr ./media
 rm -fr ./elliptic_curves
 rm -fr ./Episode7
+rm -fr ./Episode8
 rm -fr ./.ruff_cache

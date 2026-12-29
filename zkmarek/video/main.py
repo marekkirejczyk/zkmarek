@@ -11,6 +11,7 @@ from zkmarek.video.slides.episode4.episode4 import EPISODE4
 from zkmarek.video.slides.episode5.episode5 import EPISODE5
 from zkmarek.video.slides.e6.episode6 import EPISODE6
 from zkmarek.video.slides.e7.episode7 import EPISODE7
+from zkmarek.video.slides.e8.episode8 import EPISODE8
 
 from zkmarek.video.slides.short2.short2 import SHORT2
 
@@ -30,12 +31,13 @@ DECKS = {
     "E6": EPISODE6,
     "SHORT2": SHORT2,
     "E7": EPISODE7,
+    "E8": EPISODE8,
 }
 
-DEFAULT_DECK = "E7"
+DEFAULT_DECK = "E8"
 
 
-class Episode7(Scene):
+class Episode8(Scene):
     def construct(self):
         register_font("data/brand/Oxanium-Regular.ttf")
 
