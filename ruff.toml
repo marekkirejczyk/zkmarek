@@ -1,1 +1,5 @@
 line-length = 120
+
+[lint]
+# Pinned: ruff is not version-locked, and newer releases enable more rules by default.
+select = ["E4", "E7", "E9", "F"]

@@ -1,6 +1,7 @@
 ruff
 pyright
 manim == 0.19.0
+pillow < 12  # manim 0.19 cannot draw images with newer releases
 soundfile
 pyloudnorm
 pycryptodome

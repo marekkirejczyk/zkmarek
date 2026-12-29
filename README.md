@@ -45,7 +45,7 @@ DECK=E1 script/movie
 DECK=E2 script/movie
 ```
 
-Default is E1 (Episode 1).
+Default is E8 (Episode 8).
 
 Generate and open movie from specific slides:
 ```sh
@@ -67,6 +67,17 @@ script/presentation
 ```
 
 Note: Movie related scripts are tested and work on OS X.
+
+Print the script of episode 8 as a recording sheet, with sources:
+
+```sh
+script/narration
+```
+
+### Working with AI agents
+
+[`CLAUDE.md`](CLAUDE.md) describes the repository for coding agents. Prompts for larger tasks are in
+[`agent`](agent), for example [`agent/episode-8.md`](agent/episode-8.md).
 
 ### Command line interface
 
